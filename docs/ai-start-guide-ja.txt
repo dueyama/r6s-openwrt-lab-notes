@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-11-27 / guide-1.26
+﻿AI-assisted concept distribution / 2026-11-29 / guide-1.27
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -29,7 +29,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 最初の到達点は「合成データで受信・送信の表示を作り、共通の確認例を通すこと」です。その後、実機で対応するカウンターを読めるか調べます。OSをOpenWrtへ変更する工程は独立した発展段階にします。
 
-ガイド版：2026-11-27 / guide-1.26 · 共通仕様：interface-counter-v1
+ガイド版：2026-11-29 / guide-1.27 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -184,6 +184,8 @@ AIには、適用前に確かめること、適用後に確かめること、ま
 - 次の版へ引き継ぐ：起動スクリプトだけでなく、対応ドライバー・ライブラリ・設定・依存ツールも一組で管理します。次回ビルドで再検証し、保存済み救援媒体が同時に更新されたとは思わないようにします。
 
 今回の原因と自動起動確認の詳しい記録 → [https://dueyama.github.io/r6s-openwrt-lab-notes/npu.html#npu-autostart-20261029]
+
+定期的に履歴を読む場合は、保存できる時間と、実際に読取りが終わった時刻を照合してください。履歴が24時間分で、前回から24時間以上たつと、さかのぼれない時間が生じます。空白の長さも記録すると、その間を「異常なし」と数えずに済みます。 11月28日の観測例 [https://dueyama.github.io/r6s-openwrt-lab-notes/npu.html#npu-daily-crossing-20261128]
 
 
 
