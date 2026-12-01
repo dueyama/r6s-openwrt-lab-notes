@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-11-30 / guide-1.29
+﻿AI-assisted concept distribution / 2026-12-01 / guide-1.30
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -29,7 +29,7 @@ Start with a suitable part using your Raspberry Pi, Mac or Linux machine. This g
 
 The first milestone is a receive/transmit display using synthetic data that passes shared checks. Then investigate whether corresponding counters can be read on your device. Installing OpenWrt is a separate, later stage.
 
-Guide edition: 2026-11-30 / guide-1.29 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-01 / guide-1.30 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -166,6 +166,8 @@ The November10 Snort update qualified Snort/DAQ as a pair: incompatible-old-libr
 After automating an audit, record faults in the auditing mechanism too. Distinguish retries, recurrence after resolution and valid safety refusals; verify actual starts/resumption against scheduled times. Refuse oversized publication without discarding cases, and distinguish isolated all-case pagination tests from production adoption. Pending original-image preservation should not block independent due investigation. Consider resuming only unfinished stages of the same occurrence rather than repeating completed reviews. Audit-process review and subsequent adoption → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-process-review-20261111]
 
 Record the scheduled start, actual work on each item and acceptance of results on the device separately. Verify that a continue decision leads to the next recorded action, and let evidence of active work expire. Test both sides of the deadline and check that warnings return when work stops updating its progress. November 30 scheduled-check warning repair [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-progress-warnings-20261130]
+
+When a fix later receives a CVE ID, match the official fix commit and affected versions to the evidence behind the earlier decision. If the conditions still match, link the advisory to the existing record and retain its evaluation date and deadline. If they differ, start by rechecking the changed conditions. December 1 matching procedure [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#scheduled-audit-followup-20261201]
 
 The November 12 update included exact-version callers alongside the kernel/modules. Recovery checks must reconcile permissions, links and package-management state as well as contents; do not call partial preservation a whole-disk restore. For downtime comparisons, start observation before adoption and separate router reachability, external forwarding and DNS boundaries. A later successful connection check does not measure outage duration; retain “unmeasured” when appropriate. Do not subtract counters across reboot generations; preserve startup exclusions and observation gaps.
 
