@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-02 / guide-1.31
+﻿AI-assisted concept distribution / 2026-12-03 / guide-1.32
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -29,7 +29,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 最初の到達点は「合成データで受信・送信の表示を作り、共通の確認例を通すこと」です。その後、実機で対応するカウンターを読めるか調べます。OSをOpenWrtへ変更する工程は独立した発展段階にします。
 
-ガイド版：2026-12-02 / guide-1.31 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-03 / guide-1.32 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -319,6 +319,8 @@ D単独化で確認したこと → [https://dueyama.github.io/r6s-openwrt-lab-n
 定期監査にも、予約、実着手、対象全件の回答検証、保存・反映、次の自然実行という別の段階があります。手動の補完で成功しても、欠けた定期実行を成功へ書き換えず、再発原因が直ったとも断定しません。
 
 実際の移行とバッジの確認範囲 → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#notification-webpush-20261113] · 手動復旧で確認したこと → [https://dueyama.github.io/r6s-openwrt-lab-notes/luna.html#luna-manual-catchup-20261113]
+
+警告の件数は、通知本文とバッジで同じ集計を使います。保存済みの通知を再演し、版を切り替えても同じ警告を再送しないことを確認します。 12月3日の通知修正 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#warning-text-targets-20261203]
 
 
 
