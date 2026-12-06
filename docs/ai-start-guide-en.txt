@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-04 / guide-1.33
+﻿AI-assisted concept distribution / 2026-12-06 / guide-1.34
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -29,7 +29,7 @@ Start with a suitable part using your Raspberry Pi, Mac or Linux machine. This g
 
 The first milestone is a receive/transmit display using synthetic data that passes shared checks. Then investigate whether corresponding counters can be read on your device. Installing OpenWrt is a separate, later stage.
 
-Guide edition: 2026-12-04 / guide-1.33 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-06 / guide-1.34 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -323,6 +323,8 @@ Actual migration and badge-check scope → [https://dueyama.github.io/r6s-openwr
 Use the same warning count in notification text and badges. Replay saved notifications to check that switching versions does not resend the same warning. December 3 notification fix [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#warning-text-targets-20261203]
 
 After the AI returns an assessment, verify the saved result and its display. Limit retries for transient lock contention to reads, and read back the result before rewriting when publication is uncertain. December 4 audit recovery [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#traffic-publication-recovery-20261204]
+
+When switching to another official source, match the text and the conditions of the earlier judgment before carrying it forward. If a worker fails before starting its checks, return them to the original review as unfinished. December 6 audit workflow changes [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-source-recovery-20261206]
 
 
 
