@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-09 / guide-1.37
+﻿AI-assisted concept distribution / 2026-12-10 / guide-1.38
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -29,7 +29,9 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 最初の到達点は「合成データで受信・送信の表示を作り、共通の確認例を通すこと」です。その後、実機で対応するカウンターを読めるか調べます。OSをOpenWrtへ変更する工程は独立した発展段階にします。
 
-ガイド版：2026-12-09 / guide-1.37 · 共通仕様：interface-counter-v1
+実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
+
+ガイド版：2026-12-10 / guide-1.38 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
