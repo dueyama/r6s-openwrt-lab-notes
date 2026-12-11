@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-10 / guide-1.39
+﻿AI-assisted concept distribution / 2026-12-11 / guide-1.40
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -31,7 +31,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-10 / guide-1.39 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-11 / guide-1.40 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -335,6 +335,8 @@ AIが判定を返しても、結果の保存と表示まで確認します。一
 上流の安定ブランチを監視するときは、公式Gitが示す先端と実際に取得した内容を照合し、前回確認点からの差分を確認します。Gitで見た時刻をAPIや告知ページの取得時刻に上書きせず、変更した手順の隔離試験と、定期ジョブの結果を別々に記録します。 12月9日の取得手順の変更 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-source-git-20261209]
 
 内容が固定された公式資料は、原本とハッシュ、対象範囲、判断を一緒に保存します。新着や訂正は現行の公式資料で追い、判断の前提が変わったときだけ該当する過去資料を見直します。 12月10日の資料管理 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-source-retention-20261210]
+
+朝の定期確認では、現行資料の新着・変更と、根拠がそろった持越し案件を確認します。次の確認に必要な条件と元の期限を記録します。 12月11日の朝の監査手順 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-morning-scope-20261211]
 
 
 

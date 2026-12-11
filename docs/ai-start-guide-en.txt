@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-10 / guide-1.39
+﻿AI-assisted concept distribution / 2026-12-11 / guide-1.40
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -31,7 +31,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-10 / guide-1.39 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-11 / guide-1.40 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -335,6 +335,8 @@ In an audit dashboard, separate urgent warnings, pending review and the health o
 When monitoring an upstream stable branch, verify the advertised Git tip against the fetched objects and compare it with the last accepted tip. Keep Git observation times separate from API and advisory retrieval times, and record isolated workflow tests separately from scheduled execution. December 9 source workflow change [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-source-git-20261209]
 
 Keep the original, hash, scope and judgment together for pinned official material. Track new announcements and corrections through current sources, and revisit historic records when the basis for the judgment changes. December 10 source-retention changes [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-source-retention-20261210]
+
+For a scheduled morning review, check new or revised material and reopen carried-over cases when the necessary evidence is available. Retain the reopening conditions and original deadlines. December 11 morning-audit workflow [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-morning-scope-20261211]
 
 
 
