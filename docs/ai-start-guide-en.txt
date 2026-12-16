@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-15 / guide-1.43
+﻿AI-assisted concept distribution / 2026-12-16 / guide-1.44
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -31,7 +31,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-15 / guide-1.43 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-16 / guide-1.44 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -174,6 +174,8 @@ When a fix later receives a CVE ID, match the official fix commit and affected v
 Before requesting reboot approval, verify the candidate and rollback artifacts and prepare measurements and post-update checks. After approval, recheck any device conditions that may have changed and confirm that connectivity measurements are being recorded before proceeding. December 1 musl update example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#musl-memalign-update-20261201]
 
 Record virtual boot and rollback, rescue SD write and readback, and boot and management access on the target hardware as separate checks. A virtual pass leaves two hardware questions: whether the bootloader selects the old version after a failure, and whether the rescue SD restores management access. December 15 verification scope [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#kernel-virtual-lab-20261215]
+
+For recovery-media tests, record which medium provided the bootloader, where the OS booted from and whether management access stays available. To verify automatic rollback, observe the candidate boot and the previous version returning without manual intervention. December 16 hardware trials [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#rescue-sd-trials-20261216]
 
 The November 12 update included exact-version callers alongside the kernel/modules. Recovery checks must reconcile permissions, links and package-management state as well as contents; do not call partial preservation a whole-disk restore. For downtime comparisons, start observation before adoption and separate router reachability, external forwarding and DNS boundaries. A later successful connection check does not measure outage duration; retain “unmeasured” when appropriate. Do not subtract counters across reboot generations; preserve startup exclusions and observation gaps.
 
