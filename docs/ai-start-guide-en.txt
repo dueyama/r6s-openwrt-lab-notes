@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-16 / guide-1.44
+﻿AI-assisted concept distribution / 2026-12-17 / guide-1.45
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -13,6 +13,7 @@ First ask about the model, OS, storage, connections, current use and my goal. Wi
 If I plan experiments or future extensions, estimate space for the OS and added software, update workspace, and logs/databases before installation. Consider a larger initial system allocation rather than relying on total media capacity. For an existing system, inspect its current layout and free space, then explain in the plan whether changes are needed.
 If planning restoration or media migration, include consistent preservation of logs, databases and committed positions, reconciliation after restore, and checks for collection resumption. Do not reset a cursor or disable identity checks to bypass a mismatch. When moving the authoritative device, reconcile every reader path, including native controllers, UI and notifications, beyond Python callers. Do not bypass existing freshness gates to pass the migration.
 If proposing OS, kernel, driver or shared-library changes, do not treat a successful build as proof that installation is suitable. Plan compatibility checks against the current device, configuration, ABI, modules and services; preserve matching recovery artifacts; and verify alternate-media boot, management access, the restoration target and procedure. Distinguish written artifacts from the running version, and separately verify post-reboot connectivity, data, required processing and automatic startup. Do not claim an unverified recovery path works or proceed to installation before these prerequisites are established. Reconcile exact-version dependencies without forcing dependency checks aside, and distinguish installed shared libraries from their actually loaded contents.
+When designing boot or recovery, identify separately which medium supplies the bootloader, such as U-Boot, and which medium supplies OpenWrt. Changing bootloader selection order can also break an existing recovery path. If automatic rollback is a goal, include it in the initial installation plan. Before putting the device into service, plan a manual recovery path that does not depend on the loader being changed, and propose device-specific checks of boot sources and recovery after a failed boot.
 If adding or changing automatic startup, plan storage, compatible-driver and device readiness in order, bounded waits and failure records. Enablement or manual start alone is not completion: after an owner-authorized reboot, verify real output in the new boot generation. Record normal reboot, power-off/on boot and long-term observation separately; unperformed checks are not successes. Carry required dependencies together into future builds and distinguish the rescue-media version. If downtime comparison is needed, plan observation before adoption with separate router, external-forwarding and DNS checks; do not equate a later connection-check interval with actual outage.
 For the first response, return the environment assessment and a plan. Do not install software, rewrite the OS, rewire the network or change DNS/router settings yet.
 Next build the display and calculations with synthetic data only, passing every interface-counter-v1 example. Then propose reading receive/transmit counters from an interface I select.
@@ -31,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-16 / guide-1.44 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-17 / guide-1.45 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -122,6 +123,14 @@ Budget separately for writable OS/application space and the destination for logs
 In this experiment, expanding p2 from 256MiB to 5GiB required backing up/restoring data and checking boot. The 5GiB allocation is our choice; your equipment may need a different layout or capacity.
 
 Read the layout, initial-sizing rationale and expansion results → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#storage-sizing]
+
+If you plan automatic rollback, design recovery at initial setup
+
+Booting OpenWrt from SD and running U-Boot from SD first are separate steps. U-Boot on internal eMMC can run first and load OpenWrt from the SD card. Changing the early boot process on internal storage to prefer U-Boot on SD can stop the device before the OS loads and break a recovery method that previously worked, such as removing the SD card to boot from internal storage.
+
+In hindsight, if we wanted automatic rollback in this project, we should have built it into the initial installation and tested recovery before relying on the router for household connectivity. When planning with AI, identify where U-Boot and the OS come from on your specific device and prepare a manual recovery path independent of the bootloader you plan to change. Before putting the device into service, check which media are selected at power-on and restart, and verify recovery to the previous version after a candidate boot fails.
+
+Why we deferred automatic rollback on the R6S → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#automatic-rollback-deferred]
 
 Restore logs together with “how far they were read”
 
