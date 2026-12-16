@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-17 / guide-1.45
+﻿AI-assisted concept distribution / 2026-12-17 / guide-1.46
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-17 / guide-1.45 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-17 / guide-1.46 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -125,6 +125,20 @@ AIと進める四つの段階
 領域の図・初期容量の考え方・拡張結果を読む → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#storage-sizing]
 
 自動切戻しを使うなら、初回導入時に復旧経路まで設計する
+
+同じSD上のOpenWrtへ至る二つの起動順
+
+既存設定で起こり得る起動
+
+- U-Boot 内蔵eMMC
+
+- OpenWrt SDカード
+
+自動切戻しのために検討した起動
+
+- U-Boot SDカード
+
+- OpenWrt SDカード
 
 SDからOpenWrtが起動することと、SD上のU-Bootが先に動くことは別です。内蔵eMMCのU-Bootが先に動き、そこからSD上のOpenWrtを読み込む場合もあります。SD上のU-Bootを優先するために内蔵側の起動処理を変えると、失敗時にOSまで進めず、以前は使えた「SDを抜いて内蔵から起動する」という復旧手段まで失うおそれがあります。
 
