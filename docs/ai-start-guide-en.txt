@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-17 / guide-1.46
+﻿AI-assisted concept distribution / 2026-12-17 / guide-1.47
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -32,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-17 / guide-1.46 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-17 / guide-1.47 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -145,6 +145,8 @@ Booting OpenWrt from SD and running U-Boot from SD first are separate steps. U-B
 In hindsight, if we wanted automatic rollback in this project, we should have built it into the initial installation and tested recovery before relying on the router for household connectivity. When planning with AI, identify where U-Boot and the OS come from on your specific device and prepare a manual recovery path independent of the bootloader you plan to change. Before putting the device into service, check which media are selected at power-on and restart, and verify recovery to the previous version after a candidate boot fails.
 
 Why we deferred automatic rollback on the R6S → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#automatic-rollback-deferred]
+
+Keep instructions available offline. After the first rescue login, wait and try reconnecting during the same boot. Once back on internal storage, check that monitoring and notification decisions resume alongside connectivity. December 17 rescue trial [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#rescue-access-20261217]
 
 Restore logs together with “how far they were read”
 

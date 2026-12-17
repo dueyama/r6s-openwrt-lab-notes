@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-17 / guide-1.46
+﻿AI-assisted concept distribution / 2026-12-17 / guide-1.47
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-17 / guide-1.46 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-17 / guide-1.47 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -145,6 +145,8 @@ SDからOpenWrtが起動することと、SD上のU-Bootが先に動くことは
 振り返ると、この実験で自動切戻しを使うなら、家庭の通信を任せる前の初回導入時に仕組みを組み込み、復旧まで確かめておくべきでした。AIと導入を計画するときは、機種ごとにU-BootとOSの起動元を調べ、変更するブートローダーに依存しない手動復旧経路も用意します。常用前に、電源投入時と再起動時にどちらの媒体が選ばれるか、候補の起動に失敗したとき旧版へ戻れるかを確かめます。
 
 R6Sで自動切戻しを見送った経緯 → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#automatic-rollback-deferred]
+
+手順は回線が止まっても読める形で残します。救援SDでは最初のログイン後、時間を置いて同じ起動のまま再接続できるかも試しましょう。内蔵に戻したら、通信に加えて監視や通知判定の再開も確認します。 12月17日の救援SD試験 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#rescue-access-20261217]
 
 復元時は、ログと「どこまで読んだか」もセットで確認する
 
