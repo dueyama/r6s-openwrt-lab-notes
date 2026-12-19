@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-18 / guide-1.48
+﻿AI-assisted concept distribution / 2026-12-19 / guide-1.49
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -32,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-18 / guide-1.48 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-19 / guide-1.49 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -149,6 +149,8 @@ Why we deferred automatic rollback on the R6S → [https://dueyama.github.io/r6s
 Keep instructions available offline. After the first rescue login, wait and try reconnecting during the same boot. Once back on internal storage, check that monitoring and notification decisions resume alongside connectivity. December 17 rescue trial [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#rescue-access-20261217]
 
 Check reception, aggregation, AI review and notification separately. A database limit can halt aggregation even with free disk space. Compare the last processed times at each stage and keep unprocessed intervals out of all-clear results. December 18 recovery [https://dueyama.github.io/r6s-openwrt-lab-notes/luna-en.html#luna-catchup-20261218]
+
+When a job reports failure, check what was saved before rerunning it. If results were committed, match inputs and outputs to the same run and retry only the completion check to avoid duplicate work. December 19 reconciliation [https://dueyama.github.io/r6s-openwrt-lab-notes/luna-en.html#luna-completion-20261219]
 
 Restore logs together with “how far they were read”
 

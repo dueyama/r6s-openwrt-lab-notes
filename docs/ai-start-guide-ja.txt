@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-18 / guide-1.48
+﻿AI-assisted concept distribution / 2026-12-19 / guide-1.49
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-18 / guide-1.48 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-19 / guide-1.49 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -149,6 +149,8 @@ R6Sで自動切戻しを見送った経緯 → [https://dueyama.github.io/r6s-op
 手順は回線が止まっても読める形で残します。救援SDでは最初のログイン後、時間を置いて同じ起動のまま再接続できるかも試しましょう。内蔵に戻したら、通信に加えて監視や通知判定の再開も確認します。 12月17日の救援SD試験 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#rescue-access-20261217]
 
 ログ受信、集計、AI監査、通知は別々に確認しましょう。ディスクに空きがあっても、データベースの上限で集計だけが止まることがあります。各段階で最後に処理した時刻を比べ、未処理の期間を「異常なし」に含めないようにします。 12月18日の復旧例 [https://dueyama.github.io/r6s-openwrt-lab-notes/luna.html#luna-catchup-20261218]
+
+失敗と表示されたら、再実行する前にどこまで保存されたかを確かめます。結果が確定済みなら、同じ監査回の入力と出力を照合し、完了確認だけをやり直せる設計にすると、二重処理を防げます。 12月19日の再照合例 [https://dueyama.github.io/r6s-openwrt-lab-notes/luna.html#luna-completion-20261219]
 
 復元時は、ログと「どこまで読んだか」もセットで確認する
 
