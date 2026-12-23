@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-20 / guide-1.50
+﻿AI-assisted concept distribution / 2026-12-23 / guide-1.51
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -32,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-20 / guide-1.50 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-23 / guide-1.51 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -174,7 +174,7 @@ After a successful build, verify compatibility and recovery
 
 A successful build establishes that an artifact was generated. Booting and networking on the current device, and being able to recover after failure, require separate checks. These checks accounted for a substantial part of the October 29 R6S kernel repair.
 
-- Compatibility: what it must work with — Reconcile actual configuration, kernel ABI, existing modules/drivers and required services, beyond device names or version strings. Bind generated artifacts to running content using hashes or Build IDs. Identical version strings need not mean identical repairs.
+- Compatibility: what it must work with — Reconcile actual configuration, kernel ABI, existing modules/drivers and required services, beyond device names or version strings. Bind generated artifacts to running content using hashes or Build IDs. The Linux 6.12.123 build installed on December 23 and the first candidate had identical version labels for all 48 packages, yet all 48 hashes differed. Ask your AI assistant to check the update and recovery sets against their respective manifests for mixed builds.
 
 - Recovery: what to restore, where and how — Preserve boot content, configuration and data matching the current version. Backup receipt or hash agreement alone does not establish restorability. Check actual rescue-media boot, management access independent of the affected route, recovery-artifact transfer, and the target partition/procedure. Record separately whether an actual restoration was exercised.
 
