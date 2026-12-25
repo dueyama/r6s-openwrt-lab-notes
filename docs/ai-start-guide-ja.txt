@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-24 / guide-1.52
+﻿AI-assisted concept distribution / 2026-12-25 / guide-1.53
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-24 / guide-1.52 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-25 / guide-1.53 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -185,6 +185,8 @@ AIには、適用前に確かめること、適用後に確かめること、ま
 今回の判断・互換性検証・救援SD・起動確認の詳細 → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#kernel-backport-20261029]
 
 共有ライブラリを更新したら、利用中のサービスがどの版を読み込んでいるかも照合します。11月26日のOpenSSL更新では、隔離環境で旧版への復旧を試し、導入後にSnortとntopngが新版を読み込んだことを確認しました。 更新と確認の記録 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#openssl-backports-20261126]
+
+解析ツールの更新では、通信の継続、解析画面の復帰、解析記録の連続性を分けて確認しましょう。旧版に戻せても、失効した認証情報まで戻るとは限りません。 ntopngの更新例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#ntopng-20261225]
 
 11月6日のmusl更新では、libcの修正と周辺3パッケージの依存メタデータ変更を区別し、再起動後のPID 1を含む実読込みまで確認しました。同じコードへ戻せることと、パッケージDB全体が元のバイト列になることも別です。 具体的な更新・確認範囲 → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#musl-regex-repair-20261106]
 
