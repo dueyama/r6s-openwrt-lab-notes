@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-28 / guide-1.56
+﻿AI-assisted concept distribution / 2026-12-29 / guide-1.57
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-28 / guide-1.56 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-29 / guide-1.57 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -186,7 +186,7 @@ AIには、適用前に確かめること、適用後に確かめること、ま
 
 共有ライブラリを更新したら、利用中のサービスがどの版を読み込んでいるかも照合します。11月26日のOpenSSL更新では、隔離環境で旧版への復旧を試し、導入後にSnortとntopngが新版を読み込んだことを確認しました。 更新と確認の記録 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#openssl-backports-20261126]
 
-監査の履歴が増えたら、保存上限で書き込めなくなったときにどこから再開するかを決めましょう。同じ根拠をまとめる場合も、案件ごとの判断、理由、時刻がすべて元どおりに読めるか確認します。 監査の復旧例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-recovery-20261228]
+資料の取得が成功しても、最後に取得した時点が目標に届いているか確認しましょう。監査の履歴が増えたら、保存上限で書き込めなくなったときにどこから再開するかを決めましょう。同じ根拠をまとめる場合も、案件ごとの判断、理由、時刻がすべて元どおりに読めるか確認します。 監査の復旧例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-recovery-20261228]
 
 監査で「新着0件」と出たら、実際に要求を送信したか、前回からの期間に抜けがないか、取得した資料を審査したかを別々に確かめましょう。 CVE一覧の取得漏れの例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#cve-list-20261227]
 

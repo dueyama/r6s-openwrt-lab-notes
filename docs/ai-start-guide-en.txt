@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-28 / guide-1.56
+﻿AI-assisted concept distribution / 2026-12-29 / guide-1.57
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -32,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-28 / guide-1.56 · Shared contract: interface-counter-v1
+Guide edition: 2026-12-29 / guide-1.57 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -186,7 +186,7 @@ Details of this decision, compatibility checks, rescue SD and boot acceptance �
 
 When updating a shared library, check which version its consumers actually loaded. For the November 26 OpenSSL update we rehearsed rollback in isolation and then verified that Snort and ntopng loaded the new libraries on the router. Update and verification record [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#openssl-backports-20261126]
 
-Plan how to resume an audit if a history file reaches its size limit. When deduplicating evidence, verify that every decision, reason and timestamp can still be read back. Audit recovery example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-recovery-20261228]
+Even after a successful download, check that the last record reached the intended cutoff. Plan how to resume an audit if a history file reaches its size limit. When deduplicating evidence, verify that every decision, reason and timestamp can still be read back. Audit recovery example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-recovery-20261228]
 
 If an audit reports zero new items, check whether a request was sent, whether coverage is continuous since the last run and whether the retrieved records were reviewed. CVE List example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#cve-list-20261227]
 
