@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-30 / guide-1.58
+﻿AI-assisted concept distribution / 2026-12-31 / guide-1.59
 https://dueyama.github.io/r6s-openwrt-lab-notes/start
 
 
@@ -32,7 +32,7 @@ AIへ渡すテキスト版を開く・保存 [https://dueyama.github.io/r6s-open
 
 実機へ進む前に、読み取る項目、外部AIへ送る項目、設定や画面の公開範囲を確認します。設定変更が必要なら、影響する機器と元に戻す方法を確認し、変更するかどうかは自分で決めます。
 
-ガイド版：2026-12-30 / guide-1.58 · 共通仕様：interface-counter-v1
+ガイド版：2026-12-31 / guide-1.59 · 共通仕様：interface-counter-v1
 
 これは新しく用意した実装ガイドです。読者環境での端から端までの導入成功は、まだ検証していません。元のR6S実験の検証結果を、あなたの機材での成功と読み替えないでください。
 
@@ -185,6 +185,8 @@ AIには、適用前に確かめること、適用後に確かめること、ま
 今回の判断・互換性検証・救援SD・起動確認の詳細 → [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#kernel-backport-20261029]
 
 共有ライブラリを更新したら、利用中のサービスがどの版を読み込んでいるかも照合します。11月26日のOpenSSL更新では、隔離環境で旧版への復旧を試し、導入後にSnortとntopngが新版を読み込んだことを確認しました。 更新と確認の記録 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#openssl-backports-20261126]
+
+再起動の判断をする前に、AIと一緒に適用と復旧の手順を呼び出す側まで予行し、接続が切れたときに書込みが始まったかどうかを確かめる方法を決めましょう。復帰後は一度の応答で終えず、通信と主要サービスを続けて確認します。 切替と再測定の例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#platform-20261231]
 
 同じ告知の更新日時だけを変えた例をAIに渡し、以前の判断を引き継いでも元の期限が延びないか確認しましょう。対象製品が変わった場合は再審査に戻るかも確かめます。 期限を上書きした例 [https://dueyama.github.io/r6s-openwrt-lab-notes/operations.html#audit-deadlines-20261230]
 
