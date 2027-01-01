@@ -1,4 +1,4 @@
-﻿AI-assisted concept distribution / 2026-12-31 / guide-1.59
+﻿AI-assisted concept distribution / 2027-01-01 / guide-1.60
 https://dueyama.github.io/r6s-openwrt-lab-notes/start-en
 
 
@@ -32,7 +32,7 @@ The first milestone is a receive/transmit display using synthetic data that pass
 
 Before using a real device, check what will be read, what would be sent to external AI and who can access the settings or dashboard. If configuration changes are needed, identify the affected equipment and how to roll back before deciding whether to apply them.
 
-Guide edition: 2026-12-31 / guide-1.59 · Shared contract: interface-counter-v1
+Guide edition: 2027-01-01 / guide-1.60 · Shared contract: interface-counter-v1
 
 This is a newly authored implementation guide. End-to-end installation in a reader’s environment has not yet been validated. Results from the original R6S experiment do not establish success on your equipment.
 
@@ -187,6 +187,8 @@ Details of this decision, compatibility checks, rescue SD and boot acceptance �
 When updating a shared library, check which version its consumers actually loaded. For the November 26 OpenSSL update we rehearsed rollback in isolation and then verified that Snort and ntopng loaded the new libraries on the router. Update and verification record [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#openssl-backports-20261126]
 
 Before deciding to reboot, rehearse both update and recovery with your AI assistant, including the steps that invoke them. Decide how to tell whether writing began if the connection drops. After recovery, check connectivity and key services repeatedly. Switch and follow-up measurements [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#platform-20261231]
+
+Ask your AI assistant to show a day with no new records and a day when the request was never sent. Check that reviewing saved records leaves the last verified retrieval time unchanged. January 1 example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-coverage-20270101]
 
 Give the AI an example where only an advisory timestamp changes. Check that reusing the decision preserves its original deadline. Then change the affected product and check that review reopens. Deadline overwrite example [https://dueyama.github.io/r6s-openwrt-lab-notes/operations-en.html#audit-deadlines-20261230]
 
