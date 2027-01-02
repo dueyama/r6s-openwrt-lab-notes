@@ -1,3 +1,13 @@
+
+function archivedAudit(){
+  const m = /^#audit-([0-9]{4})[0-9]{4}-/.exec(location.hash);
+  if (!m || !['2026'].includes(m[1])) return;
+  const file = 'audits-' + m[1] + (document.documentElement.lang === 'en' ? '-en' : '') + '.html';
+  if (/\/audits(?:-en)?\.html$/.test(location.pathname))
+    location.replace(file + location.search + location.hash);
+}
+window.addEventListener('hashchange', archivedAudit);
+archivedAudit();
 const languageLink=document.getElementById('language');
 if(languageLink)languageLink.addEventListener('click',function(){this.href=this.getAttribute('href').split('#')[0]+location.hash;});
 const destinations={"development-history":"index","latest-audit-note":"index","daily-audit-log":"audits","system-configuration":"index","mac-docker-build":"development","raspberry-pi3-trial":"development","friendlywrt-transition":"development","added-software":"development","dashboard-migration":"development","upstream-maintenance-policy":"operations","python-rust-migration":"rust","luna-monitoring":"luna","luna-dataflow":"luna","luna-concepts":"luna","luna-examples":"luna","software-security-review":"operations","operational-features":"operations","storage-update-recovery":"operations","audit-reading":"operations","npu-platform":"npu","feature-redesign-validation":"npu","architecture":"npu","processing-spec":"npu","numerical-validation":"npu","journal":"npu","limits":"npu","design-reset":"npu","feature-stream":"npu","history-semantics":"npu","fixed-model":"npu"};

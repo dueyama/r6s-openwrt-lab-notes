@@ -120,4 +120,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dueyama.github.io/r6s-openwrt-lab-notes/start-en.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dueyama.github.io/r6s-openwrt-lab-notes/start.html" />
   </url>
+  <url>
+    <loc>https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026-en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026.html" />
+  </url>
+  <url>
+    <loc>https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026-en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dueyama.github.io/r6s-openwrt-lab-notes/audits-2026.html" />
+  </url>
 </urlset>
